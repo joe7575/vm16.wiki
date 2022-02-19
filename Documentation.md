@@ -7,4 +7,4 @@
 
 [Opcode tables ](https://github.com/joe7575/vm16/blob/master/doc/opcodes.md)
 
-[Lua API for mod programmers](https://github.com/joe7575/vm16/blob/master/doc/opcodes.md)
+[Lua API for mod programmers](https://github.com/joe7575/vm16/blob/master/doc/vm16_api.md)
