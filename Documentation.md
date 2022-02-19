@@ -1,5 +1,3 @@
-Welcome to the vm16 wiki!
-
 
 [Introduction into the VM16 Computer](https://github.com/joe7575/vm16/blob/master/doc/introduction.md)
 
