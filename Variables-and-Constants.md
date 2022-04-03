@@ -1,9 +1,7 @@
-# Variables and Constants
+### var
 
-## var
+### const
 
-## const
+### string
 
-## string
-
-## character
+### character
