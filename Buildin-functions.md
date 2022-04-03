@@ -1,9 +1,7 @@
-# Buildin functions
+### system
 
-## system
+### sleep
 
-## sleep
+### output
 
-## output
-
-## input
+### input
