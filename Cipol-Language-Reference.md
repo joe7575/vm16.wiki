@@ -1,8 +1,10 @@
 **Cipol =  C Inspired PrOgramming Language**
 
-The Cipol programming language can be divided in three main parts: functions, variables and constants, and structure.   
-
 (This wiki manual is highly inspired by the [Arduino Language Reference](https://www.arduino.cc/reference/en/))   
+
+***
+
+The Cipol programming language can be divided in three main parts: functions, variables and constants, and structure.   
 
 ## Functions
 
