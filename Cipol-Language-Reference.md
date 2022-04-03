@@ -92,11 +92,11 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Boolean Operators
 
-not (logical not)
+[not (logical not)](./Boolean-Operators#-not-logical-not)
 
-and (logical and)
+[and (logical and)](./Boolean-Operators#-and-logical-and)
 
-or (logical or)
+[or (logical or)](./Boolean-Operators#-or-logical-or)
 
 ### Pointer Access Operators
 
