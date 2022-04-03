@@ -36,11 +36,11 @@ puthex (output a number in hexadecimal representation )
 
 [var](./Variables-and-Constants#var)
 
-const
+[const](./Variables-and-Constants#const)
 
-string
+[string](./Variables-and-Constants#string)
 
-character
+[character](./Variables-and-Constants#character)
 
 ## Structure
 
