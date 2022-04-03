@@ -6,4 +6,4 @@
 
 ### {} (curly braces)
 
-### _asm_ (inline assembler)
+### \_asm\_ (inline assembler)
