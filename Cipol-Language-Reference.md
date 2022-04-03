@@ -8,13 +8,13 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Buildin functions
 
-system
+[system](./Buildin-functions#system)
 
-sleep
+[sleep](./Buildin-functions#sleep)
 
-output
+[output](./Buildin-functions#output)
 
-input
+[input](./Buildin-functions#input)
 
 ### Memory
 
