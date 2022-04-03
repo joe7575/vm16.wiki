@@ -1,9 +1,7 @@
-# Memory
-
-## memcpy
+### memcpy
 
 Copy a memory area.
 
-## memset
+### memset
 
 Initialize a memory area.
