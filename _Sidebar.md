@@ -2,3 +2,14 @@
 
 ### [Cipol-Language-Reference](./Cipol-Language-Reference)
 
+- [Arithmetic Operators](./Arithmetic-Operators)
+- [Bitwise Operators](./Bitwise-Operators)
+- [Boolean Operators](./Boolean-Operators)
+- [Buildin functions](./Buildin-functions)
+- [Control Structure](./Control-Structure)
+- [Further-Syntax](./Further-Syntax)
+- [Input Output](./Input-Output)
+- [Memory](./Memory)
+- [Pointer Access Operators](./Pointer-Access-Operators)
+- [Postfix Operators](./Postfix-Operators)
+- [Variables and Constants](./Variables-and-Constants)
