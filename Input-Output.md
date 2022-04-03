@@ -1,27 +1,24 @@
-# Input/Output
-
-## putchar
-
-#### Description
+### putchar
 
 Output a character
-
-#### Syntax
 
 ```c
 putchar(char)
 ```
 
-#### Parameters
-
 `char` ....
 
-#### Returns
+Returns nothing
 
-Nothing
+### putstr
 
-## putstr (output a string)
+Output a string.
 
-## putnum (output a number in decimal representation)
 
-## puthex (output a number in hexadecimal representation )
+### putnum
+
+Output a number in decimal representation.
+
+### puthex
+
+Output a number in hexadecimal representation.
