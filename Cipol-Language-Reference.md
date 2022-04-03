@@ -24,13 +24,13 @@ memset (initialize a memory area)
 
 ### Input/Output
 
-putchar (output a character)
+[putchar](./Input-Output#putchar)
 
-putstr (output a string)
+[putstr](./Input-Output#putstr)
 
-putnum (output a number in decimal representation)
+[putnum](./Input-Output#putnum)
 
-puthex (output a number in hexadecimal representation )
+[puthex](./Input-Output#puthex)
 
 ## Variables and Constants
 
