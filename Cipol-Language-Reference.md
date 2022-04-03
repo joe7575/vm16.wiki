@@ -34,7 +34,7 @@ puthex (output a number in hexadecimal representation )
 
 ## Variables and Constants
 
-var
+[var](./Variables-and-Constants#var)
 
 const
 
