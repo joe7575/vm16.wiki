@@ -38,6 +38,9 @@ var
 
 const
 
+string
+
+character
 
 ## Structure
 
