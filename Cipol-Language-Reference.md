@@ -58,13 +58,13 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 [import](./Further-Syntax#import)
 
-[// (comment)](./Further-Syntax#import)
+[// (comment)](./Further-Syntax#-comment)
 
-[; (semicolon)](./Further-Syntax#import)
+[; (semicolon)](./Further-Syntax#semicolon)
 
-[{} (curly braces)](./Further-Syntax#import)
+[{} (curly braces)](./Further-Syntax#(curly-braces)
 
-[\_asm\_ (inline assembler)](./Further-Syntax#import)
+[\_asm\_ (inline assembler)](./Further-Syntax#inline assembler)
 
 ### Arithmetic Operators
 
