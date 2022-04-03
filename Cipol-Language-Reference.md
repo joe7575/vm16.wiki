@@ -16,11 +16,11 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 [input](./Buildin-functions#input)
 
-### Memory
+### [Memory](./Memory)
 
-memcpy (copy a memory area)
+[memcpy](./Memory#memcpy)
 
-memset (initialize a memory area)
+[memset](./Memory#memcpy)
 
 ### Input/Output
 
