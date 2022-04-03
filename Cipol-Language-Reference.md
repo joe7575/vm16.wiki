@@ -100,9 +100,9 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Pointer Access Operators
 
-& (reference operator)
+[& (reference operator)](./Pointer-Access-Operators#-reference-operator)
 
-\* (dereference/value operator)
+[\* (dereference/value operator)](./Pointer-Access-Operators#-dereferencevalue-operator)
 
 ### Bitwise Operators
 
