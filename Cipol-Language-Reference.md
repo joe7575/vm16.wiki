@@ -70,15 +70,15 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 [% (remainder)](./Arithmetic-Operators#-remainder)
 
-\* (multiplication)
+[\* (multiplication)](./Arithmetic-Operators#-multiplication)
 
-\+ (addition)
+[\+ (addition)](./Arithmetic-Operators#-addition)
 
-\- (subtraction)
+[\- (subtraction)](./Arithmetic-Operators#-subtraction)
 
-/ (division)
+[/ (division)](./Arithmetic-Operators#-division)
 
-= (assignment)
+[= (assignment)](./Arithmetic-Operators#-assignment)
 
 ### Comparison Operators
 
