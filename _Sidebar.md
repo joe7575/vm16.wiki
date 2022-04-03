@@ -6,6 +6,7 @@
 - [Bitwise Operators](./Bitwise-Operators)
 - [Boolean Operators](./Boolean-Operators)
 - [Buildin functions](./Buildin-functions)
+- [Comparison Operators](./Comparison-Operators)
 - [Control Structure](./Control-Structure)
 - [Further-Syntax](./Further-Syntax)
 - [Input Output](./Input-Output)
