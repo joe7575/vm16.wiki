@@ -44,27 +44,27 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Control Structure
 
-else
+[else](./Control-Structure#else)
 
-for
+[for](./Control-Structure#for)
 
-if
+[if](./Control-Structure#if)
 
-return
+[return](./Control-Structure#return)
 
-while
+[while](./Control-Structure#while)
 
 ### Further Syntax
 
-import
+[import](./Further-Syntax#import)
 
-// (comment)
+[// (comment)](./Further-Syntax#import)
 
-; (semicolon)
+[; (semicolon)](./Further-Syntax#import)
 
-{} (curly braces)
+[{} (curly braces)](./Further-Syntax#import)
 
-\_asm\_ (inline assembler)
+[\_asm\_ (inline assembler)](./Further-Syntax#import)
 
 ### Arithmetic Operators
 
