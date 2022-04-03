@@ -82,17 +82,17 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Comparison Operators
 
-!= (not equal to)
+[!= (not equal to)](./Comparison-Operators#-not-equal-to)
 
-< (less than)
+[< (less than)](./Comparison-Operators#-less-than)
 
-\== (equal to)
+[\== (equal to)](./Comparison-Operators#-equal-to)
 
-\> (greater)
+[\> (greater)](./Comparison-Operators#-greater)
 
 ### Boolean Operators
 
-! (logical not)
+not (logical not)
 
 and (logical and)
 
