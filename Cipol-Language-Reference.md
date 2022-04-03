@@ -68,7 +68,7 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Arithmetic Operators
 
-% (remainder)
+[% (remainder)](./Arithmetic-Operators#-remainder)
 
 \* (multiplication)
 
