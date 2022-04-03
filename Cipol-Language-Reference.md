@@ -1,4 +1,4 @@
-Cipol =  C Inspired PrOgramming Language
+**Cipol =  C Inspired PrOgramming Language**
 
 The Cipol programming language can be divided in three main parts: functions, variables and constants, and structure.   
 
