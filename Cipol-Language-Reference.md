@@ -106,20 +106,20 @@ The Cipol programming language can be divided in three main parts: buildin funct
 
 ### Bitwise Operators
 
-& (bitwise and)
+[& (bitwise and)](./Bitwise-Operators#-bitwise-and)
 
-\<< (bitshift left)
+[\<< (bitshift left)](./Bitwise-Operators#-bitshift-left)
 
-\>> (bitshift right)
+[\>> (bitshift right)](./Bitwise-Operators#-bitwise-and)
 
-^ (bitwise xor)
+[^ (bitwise xor)](./Bitwise-Operators#-bitwise-xor)
 
-| (bitwise or)
+[| (bitwise or)](./Bitwise-Operators#-bitwise-or)
 
-~ (bitwise not)
+[~ (bitwise not)](./Bitwise-Operators#-bitwise-not)
 
 ### Postfix Operators
 
-++ (increment)
+[++ (increment)](./Postfix-Operators#-increment)
 
-/-- (decrement)
+[/-- (decrement)](./Postfix-Operators#-decrement)
