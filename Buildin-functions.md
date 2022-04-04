@@ -52,3 +52,9 @@ value = input(port)
 
 `port` is the port number. This value is mod/computer dependent.
 The function returns the read input `value`.
+
+Example:
+
+```c
+val = input(3);  // Read an input value from port #3.
+```
