@@ -47,7 +47,7 @@ output(0, 0x41 0x42);  // output the characters 'AB' on the programmer status li
 Read a value from an external device, specified by the port number.
 
 ```c
-value = input(port)
+input(port)
 ```
 
 `port` is the port number. This value is mod/computer dependent.
