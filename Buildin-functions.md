@@ -19,7 +19,7 @@ sleep(ticks)
 
 `ticks` is the time interval for which execution is to be suspended, in 100 milliseconds (or more, depending on the server time interval).
 
-Example:
+**Example:**
 
 ```c
 sleep(10); // sleep one second
@@ -36,7 +36,7 @@ output(port, value)
 `port` port number. This value is mod/computer dependent.
 `value` is the value to be output. Valid range is 0..65535
 
-Example:
+**Example:**
 
 ```c
 output(0, 0x4142);  // output the characters 'AB' on the programmer status line.
@@ -53,7 +53,7 @@ input(port)
 `port` is the port number. This value is mod/computer dependent.
 The function returns the read input `value`.
 
-Example:
+**Example:**
 
 ```c
 val = input(3);  // Read an input value from port #3.
