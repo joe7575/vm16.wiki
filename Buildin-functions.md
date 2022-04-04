@@ -39,7 +39,7 @@ output(port, value)
 Example:
 
 ```c
-output(0, 0x41 0x42);  // output the characters 'AB' on the programmer status line.
+output(0, 0x4142);  // output the characters 'AB' on the programmer status line.
 ```
 
 ### input
