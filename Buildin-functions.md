@@ -1,6 +1,6 @@
 ### system
 
-The system function allows to call some higher level of functionality outside of the CPU. System calls are mod/computer dependent and thus can't be explained here.
+The system function enables system functions to be called outside of the CPU. System calls are mod/computer dependent and thus can't be explained here.
 
 ```c
 system(num, param1, param1)
