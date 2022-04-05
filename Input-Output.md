@@ -76,6 +76,8 @@ puthex(val)
 
 `val` is the number to be output.
 
+**Examples:**
+
 ```c
 puthex(123)    ==> "007B"
 puthex(0x20)   ==> "0020"
