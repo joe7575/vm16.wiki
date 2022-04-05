@@ -51,6 +51,29 @@ func main() {
 
 ### string
 
+Text string have to be written in quotation marks, like `"Hello"`. Strings are always null-terminated. 
+A variable becomes a string (or rather, a pointer to a string) by string assignment.
+
+**Examples:**
+
+```c
+import "stdio.asm"
+
+var str1 = "Hello1";
+
+func main() {
+  var str2 = "Hello2";
+
+  putstr(str1);
+  putstr("  ");
+  putstr(str2);
+}
+```
+
+**Please note: The CPU does not support 8-bit characters. Therefore, up to 2 characters are always stored in a word. The length of the string "test" is two words, the length of the string "hello" is 3 words.**
+
+(see [String](./String) for functions to manipulate strings and arrays.
+
 ### character
 
 
