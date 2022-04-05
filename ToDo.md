@@ -21,3 +21,7 @@ func main() {
   putnum(strlen(s));
 }
 ```
+
+--------------------
+
+min und max Funktionen als math lib
