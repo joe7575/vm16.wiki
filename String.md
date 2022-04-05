@@ -8,6 +8,20 @@ strcpy(dst, src)
 
 The function returns `dest`.
 
+**Example:**
+
+```c
+import "stdio.asm"
+import "string.asm"
+
+var s = "Hello world!";
+var arr[7];
+
+func main() {
+  strcpy(arr, s);
+  putstr(arr);
+}
+```
 
 ### strlen
 
