@@ -1,24 +1,82 @@
 ### putchar
 
-Output a character
+Output a character to the programmer status line.
 
 ```c
 putchar(char)
 ```
 
-`char` ....
+`char` is the character to be output. Due to the fact that all variables are 16 bit wide, two characters can be stored in one variable. 
 
-Returns nothing
+**Examples:**
+
+```c
+import "stdio.asm"
+
+func main() {
+  var char = 'AB';
+
+  putchar(char);
+  putchar('CD');
+  putchar('e');
+}
+```
 
 ### putstr
 
-Output a string.
+Output a string to the programmer status line.
 
+
+```c
+putstr(str)
+```
+
+`str` is the string to be output.
+
+**Examples:**
+
+```c
+import "stdio.asm"
+
+var str1 = "Hello1";
+
+func main() {
+  var str2 = "Hello2";
+
+  putstr(str1);
+  putstr("  ");
+  putstr(str2);
+}
+```
 
 ### putnum
 
-Output a number in decimal representation.
+Output a number in decimal representation to the programmer status line.
+
+```c
+putnum(val)
+```
+
+`val` is the number to be output.
+
+**Examples:**
+
+```c
+putnum(123)    ==> "123"
+putnum(0x20)   ==> "32"
+```
 
 ### puthex
 
-Output a number in hexadecimal representation.
+Output a number in hexadecimal representation to the programmer status line.
+
+```c
+puthex(val)
+```
+
+`val` is the number to be output.
+
+```c
+puthex(123)    ==> "007B"
+puthex(0x20)   ==> "0020"
+```
