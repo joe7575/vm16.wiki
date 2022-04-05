@@ -40,6 +40,8 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [puthex](./Input-Output#puthex)
 
+--------------------------------------------------------------
+
 ## Variables and Constants
 
 [var](./Variables-and-Constants#var)
@@ -49,6 +51,8 @@ The Cipol programming language can be divided in three main parts: functions, va
 [string](./Variables-and-Constants#string)
 
 [character](./Variables-and-Constants#character)
+
+--------------------------------------------------------------
 
 ## Structure
 
