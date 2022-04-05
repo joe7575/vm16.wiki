@@ -53,6 +53,7 @@ func main() {
 
 Text string have to be written in quotation marks, like `"Hello"`. Strings are always null-terminated. 
 A variable becomes a string (or rather, a pointer to a string) by string assignment.
+That means not the string itself, but the address of the string is stored in the variable.
 
 **Examples:**
 
@@ -76,7 +77,20 @@ func main() {
 
 ### character
 
+Since variables are always 16 bits in size, one or two characters can be stored in a variable. Characters have to be written in single quotes, like `'A'` or `'BC'`.
 
-- 16 bit chars
-- zero termination
-- see String
+**Examples:**
+
+```c
+import "stdio.asm"
+
+var ch1 = 'He';
+
+func main() {
+  var ch2 = 'll';
+
+  putchar(ch1);
+  putchar(ch2);
+  putchar('o');
+}
+```
