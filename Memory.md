@@ -6,7 +6,7 @@ The function copies `n` words from memory area `src` to memory area `dest`.
 memcpy(dest, src, n)
 ```
 
-`dest` Pointer/address to the destination, where the content is to be copied.
+`dest` Pointer/address to the destination, where the data is to be copied.
 
 `src` Pointer/address to the source of data to be copied.
 
