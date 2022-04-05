@@ -1,7 +1,27 @@
 ### memcpy
 
-Copy a memory area.
+The function copies `n` words from memory area `src` to memory area `dest`.
 
-### memset
+```c
+memcpy(dest, src, n)
+```
 
-Initialize a memory area.
+`dest` Pointer/address to the destination, where the content is to be copied.
+
+`src` Pointer/address to the source of data to be copied.
+
+`n` The number of words to be copied.
+
+**Example:**
+
+```c
+import "mem.asm"
+
+var src = "Hello world!";
+var dest[8];
+
+main() {
+  memcpy(dest, src, 7);  // the complete string fits into 7 words of memory
+  putstr(dest);
+}
+```
