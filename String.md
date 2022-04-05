@@ -1,3 +1,5 @@
+**Please note: The CPU does not support 8-bit characters. Therefore, up to 2 characters are always stored in a word. The length of the string "test" is two words, the length of the string "hello" is 3 words.**
+
 ### strcpy
 
 Copies the string `src` into the array `dest`, including the terminating null word.
