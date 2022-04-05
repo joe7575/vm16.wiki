@@ -27,10 +27,27 @@ func main() {
     putnum(i);
   }
 }
-
 ```
 
 ### const
+
+The `const` keyword stands for constant. Constants are initialized with numbers and can't be changed (can be seen as "read-only" variables). 
+To avoid magic numbers in your program define constants with meaningful names instead.
+Constants can only be defines globally outside of a function.
+
+```c
+import "stdio.asm"
+
+const MAX_VAL = 32;
+
+func main() {
+  var i;
+
+  for(i = 0; i < MAX_VAL; i++) {
+    putnum(i);
+  }
+}
+```
 
 ### string
 
