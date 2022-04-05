@@ -23,10 +23,10 @@ strlen(str)
 import "stdio.asm"
 import "string.asm"
 
-val s = "Hello world!"
+var s = "Hello world!";
 
 func main() {
-  putchar("Length of s = ");
+  putstr("Length of s = ");
   putnum(strlen(s));
 }
 ```
