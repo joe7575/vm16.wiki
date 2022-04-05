@@ -18,12 +18,12 @@ var Counter = 12;    // With initialization of the variable
 **Examples:**
 
 ```c
-var max = 32;
+var MaxVal = 32;
 
 func main() {
   var i;
 
-  for(i = 0; i < max; i++) {
+  for(i = 0; i < MaxVal; i++) {
     putnum(i);
   }
 }
