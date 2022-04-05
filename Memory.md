@@ -25,3 +25,7 @@ main() {
   putstr(dest);
 }
 ```
+
+### memset
+
+tbd
