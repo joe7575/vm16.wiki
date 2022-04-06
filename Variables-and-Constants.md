@@ -67,9 +67,9 @@ An advantage of pointers is that they can be declared as local variable inside a
 ```c
 import "stdio.asm"
 
-var str1[] = "Hello1";                    // automatically zero terminated
-var str2[4] = {'He', 'll', 'o2', '\0'};   // explicit zero terminated
-var str3[7] = {'H', 'e', 'l', 'l', 'o', '3', '\0'};   // real characters
+var str1[] = "Hello1";                                // automatically zero terminated
+var str2[4] = {'He', 'll', 'o2', '\0'};               // explicit zero terminated
+var str3[7] = {'H', 'e', 'l', 'l', 'o', '3', '\0'};   // 8 bit characters
 var str4 = "Hello4";
 
 func main() {
