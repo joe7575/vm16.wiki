@@ -52,22 +52,34 @@ func main() {
 ### string
 
 Text string have to be written in quotation marks, like `"Hello"`. Strings are always null-terminated. 
-A variable becomes a string (or rather, a pointer to a string) by string assignment.
-That means not the string itself, but the address of the string is stored in the variable.
+Two types of strings are supported:
+
+1. array of characters. Syntax: `var s1[] = "text";`
+2. pointer to a string. Syntax: `var s2 = "text";`
+
+The first is easier to understand. The string in this case is an array of characters. `s1` is the address of the first character of the string. These strings have to be declared globally, outside of function (like arrays).
+
+Pointer to strings are more like normal variables. That means not the string itself, but the address of the string is stored in the variable.
+An advantage of pointers is that they can be declared as local variable inside a function.
 
 **Examples:**
 
 ```c
 import "stdio.asm"
 
-var str1 = "Hello1";
+var str1[] = "Hello1";                    // automatically zero terminated
+var str2[4] = {'He', 'll', 'o2', '\0'};   // explicit zero terminated
+var str3[7] = {'H', 'e', 'l', 'l', 'o', '3', '\0'};   // real characters
+var str4 = "Hello4";
 
 func main() {
-  var str2 = "Hello2";
+  var str4 = "Hello5";
 
   putstr(str1);
-  putstr("  ");
   putstr(str2);
+  putstr(str3);
+  putstr(str4);
+  putstr(str5);
 }
 ```
 
