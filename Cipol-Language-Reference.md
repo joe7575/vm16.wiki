@@ -52,6 +52,8 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [character](./Variables-and-Constants#character)
 
+[array](./Variables-and-Constants#array)
+
 --------------------------------------------------------------
 
 ## Structure
