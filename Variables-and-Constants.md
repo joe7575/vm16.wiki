@@ -57,7 +57,7 @@ Two types of strings are supported:
 1. array of characters. Syntax: `var s1[] = "text";`
 2. pointer to a string. Syntax: `var s2 = "text";`
 
-The first is easier to understand. The string in this case is an array of characters. `s1` is the address of the first character of the string. These strings have to be declared globally, outside of function (like arrays).
+The first is easier to understand. The string in this case is an array of characters. `s1` is the address of the first character of the string. These strings have to be declared globally, outside of functions (like arrays).
 
 Pointer to strings are more like normal variables. That means not the string itself, but the address of the string is stored in the variable.
 An advantage of pointers is that they can be declared as local variable inside a function.
