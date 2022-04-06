@@ -73,7 +73,7 @@ var str3[7] = {'H', 'e', 'l', 'l', 'o', '3', '\0'};   // real characters
 var str4 = "Hello4";
 
 func main() {
-  var str4 = "Hello5";
+  var str5 = "Hello5";
 
   putstr(str1);
   putstr(str2);
