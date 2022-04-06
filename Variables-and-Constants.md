@@ -3,9 +3,9 @@ Therefore, the compiler does without different data types and uses the keyword `
 
 ### var
 
-The keyword `var` is used for the definition of each variable.
-Variable definitions outside of a function are globally visible and can be used in all files of your program.
-Variable definitions inside a function are only locally visible and get lost when the function ends or returns.
+The keyword `var` is used for the creation (declaration) of each variable.
+Variable declarations outside of a function are globally visible and can be used in all files of your program.
+Variable declarations inside a function are only locally visible and get lost when the function ends or returns.
 To avoid naming conflicts, global variables should be given names that are as unique as possible.
 
 **Syntax:**
@@ -57,10 +57,10 @@ Two types of strings are supported:
 1. array of characters. Syntax: `var s1[] = "text";`
 2. pointer to a string. Syntax: `var s2 = "text";`
 
-The first is easier to understand. The string in this case is an array of characters. `s1` is the address of the first character of the string. These strings have to be declared globally, outside of functions (like arrays).
+The first is easier to understand. The string in this case is an array of characters. `s1` is the address of the first character of the string. These strings have to be created (declared) globally, outside of functions (like arrays).
 
 Pointer to strings are more like normal variables. That means not the string itself, but the address of the string is stored in the variable.
-An advantage of pointers is that they can be declared as local variable inside a function.
+An advantage of pointers is that they can be created (declared) as local variable inside a function.
 
 **Examples:**
 
@@ -105,4 +105,42 @@ func main() {
   putchar(ch2);
   putchar('o');
 }
+```
+
+### array
+
+An array is a collection of words that are accessed with an index number. Copil supports only one-dimensional arrays. Using there kind of arrays is relatively straightforward.
+
+**Creating (Declaring) an Array:**
+
+All of the methods below are valid ways to create (declare) an array.
+
+```c
+var myVals[6];
+var myNums[] = {2, 4, 8, 3, 6};
+var arr1[5] = {2, 4, 8, 3, 2};
+```
+
+You can declare an array without initializing it as in `myVals`.
+In `myNums` we declare an array without explicitly choosing a size. The compiler counts the elements and creates an array of the appropriate size.
+Finally you can both initialize and size your array, as in `arr1`.
+
+**Accessing an Array**
+
+Arrays are zero indexed, that is, referring to the array initialization above, the first element of the array is at index 0, hence
+`myVals[0] = 2`, `myVals[1] == 4`, and so forth.
+
+It also means that in an array with ten elements, index nine is the last element.
+For this reason you should be careful in accessing arrays. Accessing past the end of an array (using an index number greater than your declared array size - 1) is reading from memory that is in use for other purposes. Reading from these locations is probably not going to do much except yield invalid data. Writing to random memory locations is definitely a bad idea and can often lead to unhappy results such as crashes or program malfunction. This can also be a difficult bug to track down.
+
+To assign a value to an array:
+
+```c
+arr1[0] = 10;
+```
+
+To retrieve a value from an array:
+
+```c
+var x = myNums[4];
 ```
