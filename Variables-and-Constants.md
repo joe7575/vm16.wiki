@@ -12,7 +12,7 @@ To avoid naming conflicts, global variables should be given names that are as un
 
 ```
 var myVar;           // Will be initialized with the value zero.
-var Counter = 12;    // With initialization of the variable
+var Counter = 12;    // Will be initialized with the value 12.
 ```
 
 **Examples:**
