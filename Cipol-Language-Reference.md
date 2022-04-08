@@ -142,4 +142,4 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 ### Operator Precedence
 
-[/-- (Operator Precedence)](./Postfix-Operators#Operator-Precedence)
+[Operator Precedence](./Operator-Precedence)
