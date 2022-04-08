@@ -108,8 +108,6 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 ### Boolean Operators
 
-[not (logical not)](./Boolean-Operators#-not-logical-not)
-
 [and (logical and)](./Boolean-Operators#-and-logical-and)
 
 [or (logical or)](./Boolean-Operators#-or-logical-or)
