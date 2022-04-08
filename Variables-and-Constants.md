@@ -18,6 +18,8 @@ var Counter = 12;    // Will be initialized with the value 12.
 **Examples:**
 
 ```c
+import "stdio.asm"
+
 var MaxVal = 32;
 
 func main() {
