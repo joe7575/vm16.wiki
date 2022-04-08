@@ -1,11 +1,26 @@
 ### and (logical and)
 
+Logical AND results are true only if both operands are true. Alternatively to `and` the `&&` operator can be used (as in C).
+
+**Example:**
+
+```c
+if((a == 1) and (b == 2)) { ...
+```
+
 ### or (logical or)
 
+Logical OR results are true only if one of both operands are true. Alternatively to `or` the `||` operator can be used (as in C).
 
-Boolean Operators can be used in Conditions used in if, for, and while :
+**Example:**
 
-**Examples:**
+```c
+if((a == 1) or (b == 2)) { ...
+```
+
+Boolean Operators can only be used in `if`, `for`, and `while` condition.
+
+**Example:**
 
 ```c
 import "stdio.asm"
