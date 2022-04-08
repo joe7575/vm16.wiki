@@ -39,25 +39,6 @@ Compares the variable on the left with the value or variable on the right of the
 if(a  > b) { ...
 ```
 
-
-
-
-**Example:**
-
-```c
-if((a == 1) and (b == 2)) { ...
-```
-
-### or (logical or)
-
-Logical OR results are true only if one of both operands are true. Alternatively to `or` the `||` operator can be used (as in C).
-
-**Example:**
-
-```c
-if((a == 1) or (b == 2)) { ...
-```
-
 Comparison Operators can only be used in `if`, `for`, and `while` condition.
 
 **Example:**
