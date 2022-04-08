@@ -11,9 +11,8 @@
 - [Further-Syntax](./Further-Syntax)
 - [Input Output](./Input-Output)
 - [Memory](./Memory)
+- [Operator Precedence](./Operator-Precedence)
 - [Pointer Access Operators](./Pointer-Access-Operators)
 - [Postfix Operators](./Postfix-Operators)
 - [String](./String)
 - [Variables and Constants](./Variables-and-Constants)
-
-- [Operator Precedence](./Operator-Precedence)
