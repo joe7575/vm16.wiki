@@ -1,7 +1,9 @@
 ### system
 
 The system function enables system functions to be called outside of the CPU. System calls are mod/computer dependent and thus can't be explained here. The function accepts 2 or 3 parameters.
-System #0 is reserved for character outputs on the programmer's status line.
+
+`num` is the system call number. Depending on the system call number, additional parameters have to be passed. 
+Number `0` is reserved for character outputs on the programmer's status line.
 
 ```c
 system(num, param1)
@@ -13,9 +15,6 @@ system(num, param1, param2)
 ```c
 system(0, 'AB');  // output the characters 'AB' on the programmer's status line.
 ```
-
-`num` is the system call number. Depending on the system call number, additional parameters have to be passed. 
-
 
 ### sleep
 
