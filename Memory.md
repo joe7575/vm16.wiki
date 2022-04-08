@@ -15,6 +15,7 @@ memcpy(dest, src, n)
 **Example:**
 
 ```c
+import "stdio.asm"
 import "mem.asm"
 
 var src = "Hello world!";
