@@ -24,11 +24,15 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [memset](./Memory#memcpy)
 
+[memcmp](./Memory#memcmp)
+
 ### String
 
 [strcpy](./String#strcpy)
 
 [strlen](./String#strlen)
+
+[strcmp](./String#strcmp)
 
 ### Input/Output
 
