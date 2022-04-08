@@ -1,9 +1,17 @@
 ### system
 
-The system function enables system functions to be called outside of the CPU. System calls are mod/computer dependent and thus can't be explained here.
+The system function enables system functions to be called outside of the CPU. System calls are mod/computer dependent and thus can't be explained here. The function accepts 2 or 3 parameters.
+System #0 is reserved for character outputs on the programmer's status line.
 
 ```c
-system(num, param1, param1)
+system(num, param1)
+system(num, param1, param2)
+```
+
+**Example:**
+
+```c
+system(0, 'AB');  // output the characters 'AB' on the programmer's status line.
 ```
 
 `num` is the system call number. Depending on the system call number, additional parameters have to be passed. 
@@ -39,7 +47,6 @@ output(port, value)
 **Example:**
 
 ```c
-output(0, 'AB');  // output the characters 'AB' on the programmer status line.
 output(1, 123);   // output the value `123` on port #1 (whatever it is)
 ```
 
