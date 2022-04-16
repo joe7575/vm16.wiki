@@ -28,6 +28,7 @@ func main() {
   for(i = 0; i < MaxVal; i++) {
     putnum(i);
   }
+  return;
 }
 ```
 
@@ -48,6 +49,7 @@ func main() {
   for(i = 0; i < MAX_VAL; i++) {
     putnum(i);
   }
+  return;
 }
 ```
 
@@ -82,6 +84,7 @@ func main() {
   putstr(str3);
   putstr(str4);
   putstr(str5);
+  return;
 }
 ```
 
@@ -106,6 +109,7 @@ func main() {
   putchar(ch1);
   putchar(ch2);
   putchar('o');
+  return;
 }
 ```
 
