@@ -5,14 +5,16 @@ Therefore, the compiler does without different data types and uses the keyword `
 
 The keyword `var` is used for the creation (declaration) of each variable.
 Variable declarations outside of a function are globally visible and can be used in all files of your program.
+Variable declarations outside of a function with the keyword `static ` are only visible in the current file.
 Variable declarations inside a function are only locally visible and get lost when the function ends or returns.
-To avoid naming conflicts, global variables should be given names that are as unique as possible.
+To avoid naming conflicts, use function local or static variables as far as possible. Global variables should be given names that are as unique as possible.
 
 **Syntax:**
 
 ```
 var myVar;           // Will be initialized with the value zero.
 var Counter = 12;    // Will be initialized with the value 12.
+static var State;    // Static variable, only visible and usable within the current file.
 ```
 
 **Examples:**
@@ -30,6 +32,17 @@ func main() {
   }
   return;
 }
+```
+
+### static
+
+The keyword `static` is used for the creation of file local variables. These variable are only visible and useable in the file in which they are created.
+
+**Syntax:**
+
+```
+static var Counter = 12;    // Will be initialized with the value 12.
+static var State;           // Will be initialized with the value zero.
 ```
 
 ### const
