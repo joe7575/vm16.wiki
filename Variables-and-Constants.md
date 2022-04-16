@@ -36,7 +36,7 @@ func main() {
 
 ### static
 
-The keyword `static` is used for the creation of file local variables. These variable are only visible and useable in the file in which they are created.
+The keyword `static` is used for the creation of file local variables. These variables are only visible and useable in the file in which they are created.
 
 **Syntax:**
 
