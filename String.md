@@ -22,6 +22,7 @@ var arr[7];
 func main() {
   strcpy(arr, s);
   putstr(arr);
+  return;
 }
 ```
 
@@ -44,5 +45,6 @@ var s = "Hello world!";
 func main() {
   putstr("Length of s = ");
   putnum(strlen(s));
+  return;
 }
 ```
