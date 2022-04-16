@@ -51,5 +51,6 @@ func main() {
     putnum(i);
     i--;
   }
+  return;
 }
 ```
