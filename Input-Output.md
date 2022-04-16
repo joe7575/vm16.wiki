@@ -19,6 +19,7 @@ func main() {
   putchar(char);
   putchar('CD');
   putchar('e');
+  return;
 }
 ```
 
@@ -46,6 +47,7 @@ func main() {
   putstr(str1);
   putstr("  ");
   putstr(str2);
+  return;
 }
 ```
 
