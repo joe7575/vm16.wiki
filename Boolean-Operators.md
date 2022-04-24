@@ -26,9 +26,7 @@ Boolean Operators can only be used in `if`, `for`, and `while` condition.
 import "stdio.asm"
 
 func init() {
-}
 
-func loop() {
   var a = 1;
   var b = 2;
   var i;
@@ -54,5 +52,8 @@ func loop() {
     putnum(i);
     i--;
   }
+}
+
+func loop() {
 }
 ```
