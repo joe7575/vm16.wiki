@@ -52,7 +52,4 @@ func init() {
     i--;
   }
 }
-
-func loop() {
-}
 ```
