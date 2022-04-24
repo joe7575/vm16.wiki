@@ -21,7 +21,7 @@ import "mem.asm"
 var src = "Hello world!";
 var dest[8];
 
-main() {
+foo() {
   memcpy(dest, src, 7);  // the complete string fits into 7 words of memory
   putstr(dest);
   return;
