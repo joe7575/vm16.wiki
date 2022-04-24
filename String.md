@@ -19,7 +19,7 @@ import "string.asm"
 var s = "Hello world!";
 var arr[7];
 
-func main() {
+func foo() {
   strcpy(arr, s);
   putstr(arr);
   return;
@@ -42,7 +42,7 @@ import "string.asm"
 
 var s = "Hello world!";
 
-func main() {
+func foo() {
   putstr("Length of s = ");
   putnum(strlen(s));
   return;
