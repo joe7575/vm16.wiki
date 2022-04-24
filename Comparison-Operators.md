@@ -46,7 +46,7 @@ Comparison Operators can only be used in `if`, `for`, and `while` condition.
 ```c
 import "stdio.asm"
 
-func main() {
+func init() {
   var a = 1;
   var b = 2;
   var i;
@@ -72,6 +72,5 @@ func main() {
     putnum(i);
     i--;
   }
-  return;
 }
 ```
