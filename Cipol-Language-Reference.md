@@ -50,6 +50,8 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [var](./Variables-and-Constants#var)
 
+[static](./Variables-and-Constants#static)
+
 [const](./Variables-and-Constants#const)
 
 [string](./Variables-and-Constants#string)
