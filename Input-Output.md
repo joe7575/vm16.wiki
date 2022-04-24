@@ -13,7 +13,7 @@ putchar(char)
 ```c
 import "stdio.asm"
 
-func main() {
+func foo() {
   var char = 'AB';
 
   putchar(char);
@@ -41,7 +41,7 @@ import "stdio.asm"
 
 var str1 = "Hello1";
 
-func main() {
+func foo() {
   var str2 = "Hello2";
 
   putstr(str1);
