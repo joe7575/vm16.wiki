@@ -44,6 +44,20 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [puthex](./Input-Output#puthex)
 
+### Math
+
+[min](./Math#min)
+
+[max](./Math#max)
+
+### Stdlib
+
+[itoa](./Stdlib#itoa)
+
+[itoha](./Stdlib#itoha)
+
+[halt](./Stdlib#halt)
+
 --------------------------------------------------------------
 
 ## Variables and Constants
