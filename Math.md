@@ -1,6 +1,6 @@
 Only two function are available so far, but more will follow.
 
-***min***
+### min
 
 Return the smaller value of the two provided values.
 
@@ -8,7 +8,7 @@ Return the smaller value of the two provided values.
 var c = min(a, b);
 ```
 
-***max***
+### max
 
 Return the greater value of the two provided values.
 
