@@ -9,6 +9,8 @@ ptr = itoa(val, s)
 **Example:**
 
 ```c
+var buff[4];
+...
 putstr(itoa(123, buff));
 ```
 
