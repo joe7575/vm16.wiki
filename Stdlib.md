@@ -36,3 +36,6 @@ var buff[4];
 putstr(itoha(0x12A, buff));  // => "012A"
 ```
 
+### halt
+
+`halt` aborts the program execution.
