@@ -3,7 +3,7 @@
 ```c
 ptr = itoa(val, s)
 ```
-`val` is the provided value, `s` is a pointer to the buffer for the result string. Th4e function returns the pointer the string.
+`val` is the provided value, `s` is a pointer to the buffer for the result string. The function returns the pointer the string.
 
 
 **Example:**
