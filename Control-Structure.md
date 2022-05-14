@@ -109,7 +109,7 @@ goto label; // Continue the program at label
 
 ```c
 for(i = 0; i < 100; i++) {
-  for(byte g = 255; g > 0; g--) {
+  for(j = 0; j < 100; j++) {
     if (input(0) == 0) {
       goto exit;
     }
