@@ -1,6 +1,12 @@
+### break
+
+### continue
+
 ### else
 
 ### for
+
+### goto
 
 ### if
 
