@@ -69,7 +69,7 @@ The `for` statement is used to repeat a block of statements enclosed in curly br
 **Syntax:**
 
 ```
-for (initialization; condition; increment) {
+for(initialization; condition; increment) {
   // statement(s);
 }
 ```
@@ -95,9 +95,28 @@ for(i = 0; i < 5; i++) {
 
 ### goto
 
+Continue the program execution at the point specified by the label.
+
+**Syntax:**
+
+label:
+
+goto label; // Continue the program at label
+
 **Example:**
 
 ```c
+for(i = 0; i < 100; i++) {
+  for(byte g = 255; g > 0; g--) {
+    if (input(0) == 0) {
+      goto exit;
+    }
+    // more statements ...
+  }
+}
+
+exit:
+// more statements ...
 ```
 
 -------------------------
