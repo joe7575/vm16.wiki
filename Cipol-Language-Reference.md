@@ -80,9 +80,15 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 ### Control Structure
 
+[break](./Control-Structure#break)
+
+[continue](./Control-Structure#continue)
+
 [else](./Control-Structure#else)
 
 [for](./Control-Structure#for)
+
+[goto](./Control-Structure#goto)
 
 [if](./Control-Structure#if)
 
