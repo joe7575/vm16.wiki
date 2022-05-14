@@ -138,34 +138,61 @@ if (condition) {
 **Example:**
 
 ```c
-  if(a == 0) {
-    putstr("ok");
-  } 
+if(a == 0) {
+  putstr("ok");
+} 
 
-  if((a > 2) {
-    putstr("ok");
-  }
+if((a > 2) {
+  putstr("ok");
+}
 
-  if((a == 0) || (b == 2)) {
-    putstr("ok");
-  }
+if((a == 0) || (b == 2)) {
+  putstr("ok");
+}
 ```
 
 ---------------------------
 
 ### return
 
+Terminate a function and return a value from a function to the calling function, if desired.
+
 **Example:**
 
 ```c
+func test(a) {
+  var d = 4;
+  if(d > a) {
+    return 0;
+  }
+  return 15;
+}
 ```
 
 -----------------------
 
 ### while
 
+A `while` loop will loop continuously, and infinitely, until the expression inside the parenthesis, () becomes false. Something must change the tested variable, or the while loop will never exit. This could be in your code, such as an incremented variable, or an external condition, such as testing a sensor.
+
+**Syntax:**
+
+```c
+while (condition) {
+  // statement(s)
+}
+```
+
+
 **Example:**
 
 ```c
+var i = 1;
+
+while(i < 32) {
+  c = get_char(i);
+  output(0, c);
+  i = i + 1;
+}
 ```
 
