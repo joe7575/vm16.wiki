@@ -125,9 +125,30 @@ exit:
 
 ### if
 
+The `if` statement checks for a condition and executes the following statement or series of statements if the condition is "true".
+
+**Syntax:**
+
+```c
+if (condition) {
+  //statement(s)
+}
+```
+
 **Example:**
 
 ```c
+  if(a == 0) {
+    putstr("ok");
+  } 
+
+  if((a > 2) {
+    putstr("ok");
+  }
+
+  if((a == 0) || (b == 2)) {
+    putstr("ok");
+  }
 ```
 
 ---------------------------
