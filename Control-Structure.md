@@ -34,6 +34,8 @@ The following code outputs the string "i > 2" only if the value of i > 2.
   }
 ```
 
+
+
 ### else
 
 The `if…​else` allows greater control over the flow of code than the basic `if` statement. An `else` block will be executed if the condition in the `if` statement results in false. The `else` can proceed another `if` test, so that multiple, mutually exclusive tests can be run at the same time.
@@ -55,12 +57,16 @@ else {
   // do Thing C
 }```
 
+
+
 ### for
 
 **Example:**
 
 ```c
 ```
+
+
 
 ### goto
 
@@ -69,6 +75,8 @@ else {
 ```c
 ```
 
+
+
 ### if
 
 **Example:**
@@ -76,12 +84,16 @@ else {
 ```c
 ```
 
+
+
 ### return
 
 **Example:**
 
 ```c
 ```
+
+
 
 ### while
 
