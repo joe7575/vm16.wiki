@@ -16,6 +16,8 @@
   }
 ```
 
+---------------------
+
 ### continue
 
 `continue` skips the rest of the current iteration of a `for` or `while` loop. It continues by checking the conditional expression of the loop, and proceeding with any subsequent iterations.
@@ -34,7 +36,7 @@ The following code outputs the string "i > 2" only if the value of i > 2.
   }
 ```
 
-
+-------------------------
 
 ### else
 
@@ -57,7 +59,7 @@ else {
   // do Thing C
 }```
 
-
+--------------------------
 
 ### for
 
@@ -66,7 +68,7 @@ else {
 ```c
 ```
 
-
+------------------------
 
 ### goto
 
@@ -75,7 +77,7 @@ else {
 ```c
 ```
 
-
+-------------------------
 
 ### if
 
@@ -84,7 +86,7 @@ else {
 ```c
 ```
 
-
+---------------------------
 
 ### return
 
@@ -93,7 +95,7 @@ else {
 ```c
 ```
 
-
+-----------------------
 
 ### while
 
