@@ -99,9 +99,11 @@ Continue the program execution at the point specified by the label.
 
 **Syntax:**
 
+```c
 label:
 
 goto label; // Continue the program at label
+```
 
 **Example:**
 
