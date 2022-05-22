@@ -24,7 +24,7 @@ Values like in `var Counter = 12` can be written as decimal, hexadecimal and oct
 ```
 var Counter = 0377;     // Octal numbers have a leading '0'.
 var Counter = 511;      // Decimal number.
-var Counter = 0x1FF;    // Octal numbers have a leading '0x'.
+var Counter = 0x1FF;    // Hexadecimal numbers have a leading '0x'.
 ```
 
 All three figures have the same value 511.
