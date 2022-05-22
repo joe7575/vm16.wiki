@@ -4,7 +4,7 @@ Strings are a sequence of characters. This is a string: `"Hello world"`. Strings
 
 A character is an 8 bit value. Character are limited to the ASCII character set.
 By means of octal escape sequences you can store any binary data into a string. This is typically used for command/communication purposes.
-Escape sequences start with a backslash ('\') followed by three digits:
+Escape sequences start with a backslash ('\\') followed by three digits:
 
 ```lua
 var s1 = "\001\002\003";   // corresponds to: arr[3] = {1, 2, 3};
