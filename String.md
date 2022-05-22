@@ -2,7 +2,7 @@ Strings are a sequence of characters. This is a string: `"Hello world"`. Strings
 
 **Please note: The CPU does not support 8-bit characters. Therefore, up to 2 characters are always stored in a word. The length of the string "test" is two words, the length of the string "hello" is 3 words.**
 
-A character are an 8 bit value. It is limited to the  ASCII character set.
+A character is an 8 bit value. Character are limited to the ASCII character set.
 By means of octal escape sequences you can store any binary data into a string. This is typically used for command/communication purposes.
 Escape sequences start with a backslash ('\') followed by three digits:
 
