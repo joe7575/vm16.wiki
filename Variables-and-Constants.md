@@ -5,9 +5,11 @@ Therefore, the compiler does without different data types and uses the keyword `
 
 The keyword `var` is used for the creation (declaration) of each variable.
 Variable declarations outside of a function are globally visible and can be used in all files of your program.
-Variable declarations outside of a function with the keyword `static ` are only visible in the current file.
+Variable declarations outside of a function with the keyword `static` are only visible in the current file.
 Variable declarations inside a function are only locally visible and get lost when the function ends or returns.
 To avoid naming conflicts, use function local or static variables as far as possible. Global variables should be given names that are as unique as possible.
+
+The default type for variables is "unsigned 16 bit". Variables can store values from 0 to 65535. Other data types are not supported.
 
 **Syntax:**
 
@@ -16,6 +18,17 @@ var myVar;           // Will be initialized with the value zero.
 var Counter = 12;    // Will be initialized with the value 12.
 static var State;    // Static variable, only visible and usable within the current file.
 ```
+
+Values like in `var Counter = 12` can be written as decimal, hexadecimal and octal value.
+
+```
+var Counter = 0377;     // Octal numbers have a leading '0'.
+var Counter = 511;      // Decimal number.
+var Counter = 0x1FF;    // Octal numbers have a leading '0x'.
+```
+
+All three figures have the same value 511.
+
 
 **Examples:**
 
