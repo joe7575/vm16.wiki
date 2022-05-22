@@ -1,4 +1,4 @@
-Strings are a sequence of characters. This is a string: `"Hello world". Strings start and end with a double quote and are automatically zero terminated. (Strings have to be zero terminated. The zero character ('\0') marks the end of the string)
+Strings are a sequence of characters. This is a string: `"Hello world"`. Strings start and end with a double quote and are automatically zero terminated. (Strings have to be zero terminated. The zero character ('\0') marks the end of the string)
 
 **Please note: The CPU does not support 8-bit characters. Therefore, up to 2 characters are always stored in a word. The length of the string "test" is two words, the length of the string "hello" is 3 words.**
 
