@@ -18,7 +18,7 @@ Copies the string `src` into the array `dest`, including the terminating null wo
 strcpy(dst, src)
 ```
 
-The function returns `dest`.
+The function returns `dst`.
 
 **Example:**
 
