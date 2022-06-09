@@ -18,7 +18,7 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [input](./Buildin-functions#input)
 
-### Memory
+### Memory library (mem.asm)
 
 [memcpy](./Memory#memcpy)
 
@@ -26,7 +26,7 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [memcmp](./Memory#memcmp)
 
-### String
+### String library (string.asm)
 
 [strcpy](./String#strcpy)
 
@@ -34,7 +34,7 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [strcmp](./String#strcmp)
 
-### Input/Output
+### Input/Output library (stdio.asm)
 
 [putchar](./Input-Output#putchar)
 
@@ -44,13 +44,13 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [puthex](./Input-Output#puthex)
 
-### Math
+### Math library (math.asm)
 
 [min](./Math#min)
 
 [max](./Math#max)
 
-### Stdlib
+### Standard library (stdlib.asm)
 
 [itoa](./Stdlib#itoa)
 
