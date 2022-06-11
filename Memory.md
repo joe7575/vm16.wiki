@@ -30,4 +30,14 @@ foo() {
 
 ### memset
 
-tbd
+Fill block of memory
+
+```c
+memset(ptr, value, num)
+```
+
+`ptr` Pointer to the block of memory to fill.
+
+`val` Value to be set. 
+
+`num` Number of words to be set to the value.
