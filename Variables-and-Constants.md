@@ -151,6 +151,11 @@ All of the methods below are valid ways to create (declare) an array.
 var myVals[6];
 var myNums[] = {2, 4, 8, 3, 6};
 var arr1[5] = {2, 4, 8, 3, 2};
+
+func foo() {
+  var a[2];  // The only way to declare function-local arrays
+  ...
+}
 ```
 
 You can declare an array without initializing it as in `myVals`.
