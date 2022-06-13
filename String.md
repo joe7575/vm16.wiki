@@ -62,7 +62,7 @@ func foo() {
 }
 ```
 
-### strncmp
+### strcmp
 
 ```c
 strcmp(str1, str2)
