@@ -93,5 +93,19 @@ func loop() {
 }
 ```
 
+### strpack
 
+```c
+strpack(s)
 ```
+
+Compresses the specified string into a normalized string.
+Adding to strings with `strcat()` will give you a valid sting, but presumably with an unnormalized memory layout. Example:
+
+```c
+  strcpy(s, "123");   ; => {0x3132, 0x0033, 0x0000}
+  strcat(s, "45");    ; => {0x3132, 0x0033, 0x3435, 0x0000} 
+  strpack(s);         ; => {0x3132, 0x3334, 0x0035, 0x0000}
+```
+
+E. g. strcmp(s, "12345") would return an incorrect result, if you do not normalize the string.
