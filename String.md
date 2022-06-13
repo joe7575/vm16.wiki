@@ -67,6 +67,9 @@ strcat (dst, src)
 Concatenate two strings.
 Appends a copy of the source string to the destination string. The terminating null character in destination is overwritten by the first character of source, and a null-character is included at the end of the new string.
 
+- `dst` Pointer to the destination array, which should be large enough to contain the concatenated resulting string.
+- `src` C string to be appended. This should not overlap destination.
+
 **Example:**
 
 ```c
