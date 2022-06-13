@@ -62,6 +62,31 @@ func foo() {
 }
 ```
 
+### strncmp
+
+```c
+strcmp(str1, str2)
+```
+
+Compare characters of two strings.
+
+This function starts comparing the first character of each string. If they are equal to each other, it continues with the following pairs until the characters differ, or until a terminating null-character is reached.
+
+- `str1` String to be compared.
+- `str2` String to be compared.
+
+The function returns 0, if the contents of both strings are equal.
+
+**Example:**
+
+```c
+func init() {
+  if(strcmp(s, "123") == 0) {
+    putstr("strings are equal");
+  }
+}
+```
+
 ### strcat
 
 ```c
