@@ -57,4 +57,34 @@ func foo() {
   putnum(strlen(s));
   return;
 }
+
+### strcat
+
+```c
+strcat (dst, src)
+```
+
+Concatenate two strings.
+Appends a copy of the source string to the destination string. The terminating null character in destination is overwritten by the first character of source, and a null-character is included at the end of the new string.
+
+**Example:**
+
+```c
+import "string.asm"
+
+var s[32] = {0};
+
+func init() {
+  strcpy(s, "Hello");
+  strcat(s, "");
+  strcat(s, "world");
+  putstr(s);
+}
+
+func loop() {
+  halt();
+}
+```
+
+
 ```
