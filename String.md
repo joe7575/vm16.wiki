@@ -60,6 +60,7 @@ func foo() {
   putnum(strlen(s));
   return;
 }
+```
 
 ### strcat
 
