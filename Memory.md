@@ -6,11 +6,9 @@ The function copies `n` words from memory area `src` to memory area `dest`.
 memcpy(dest, src, n)
 ```
 
-`dest` Pointer/address to the destination, where the data is to be copied.
-
-`src` Pointer/address to the source of data to be copied.
-
-`n` The number of words to be copied.
+- `dest` Pointer/address to the destination, where the data is to be copied.
+- `src` Pointer/address to the source of data to be copied.
+- `n` The number of words to be copied.
 
 **Example:**
 
@@ -36,8 +34,6 @@ Fill block of memory
 memset(ptr, value, num)
 ```
 
-`ptr` Pointer to the block of memory to fill.
-
-`val` Value to be set. 
-
-`num` Number of words to be set to the value.
+- `ptr` Pointer to the block of memory to fill.
+- `val` Value to be set. 
+- `num` Number of words to be set to the value.
