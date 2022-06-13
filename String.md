@@ -18,6 +18,9 @@ Copies the string `src` into the array `dest`, including the terminating null wo
 strcpy(dst, src)
 ```
 
+- `dst` Pointer to the destination array where the content is to be copied
+- `src` String to be copied
+
 The function returns `dst`.
 
 **Example:**
