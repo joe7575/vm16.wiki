@@ -34,6 +34,8 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [strcmp](./String#strcmp)
 
+[strcat](./String#strcat)
+
 [strpack](./String#strpack)
 
 ### Input/Output library (stdio.asm)
