@@ -70,7 +70,7 @@ strcmp(str1, str2)
 
 Compare characters of two strings.
 
-This function starts comparing the first character of each string. If they are equal to each other, it continues with the following pairs until the characters differ, or until a terminating null-character is reached.
+This function starts comparing the first words of each string. If they are equal to each other, it continues with the following pairs until the words differ, or until a terminating null-word is reached.
 
 - `str1` String to be compared.
 - `str2` String to be compared.
@@ -94,10 +94,10 @@ strcat (dst, src)
 ```
 
 Concatenate two strings.
-Appends a copy of the source string to the destination string. The terminating null character in destination is overwritten by the first character of source, and a null-character is included at the end of the new string.
+Appends a copy of the source string to the destination string. The terminating null-word in destination is overwritten by the first word of source, and a null-word is included at the end of the new string.
 
 - `dst` Pointer to the destination array, which should be large enough to contain the concatenated resulting string.
-- `src` C string to be appended. This should not overlap destination.
+- `src` String to be appended. This should not overlap destination.
 
 **Example:**
 
