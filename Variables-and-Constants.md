@@ -47,16 +47,6 @@ func main() {
 }
 ```
 
-### static
-
-The keyword `static` is used for the creation of file local variables. These variables are only visible and useable in the file in which they are created.
-
-**Syntax:**
-
-```
-static var Counter = 12;    // Will be initialized with the value 12.
-static var State;           // Will be initialized with the value zero.
-```
 
 ### const
 
@@ -77,6 +67,18 @@ func main() {
   }
   return;
 }
+```
+
+### static
+
+The keyword `static` is used for the creation of file local variables and constants. These variables are only visible and useable in the file in which they are created.
+
+**Syntax:**
+
+```
+static var Counter = 12;    // Will be initialized with the value 12.
+static var State;           // Will be initialized with the value zero.
+static const MAX1 = 100;
 ```
 
 ### string
