@@ -154,6 +154,9 @@ var myVals[6];
 var myNums[] = {2, 4, 8, 3, 6};
 var arr1[5] = {2, 4, 8, 3, 2};
 
+const SIZE = 10;
+var arr2[SIZE];
+
 func foo() {
   var a[2];  // The only way to declare function-local arrays
   ...
