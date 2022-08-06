@@ -18,7 +18,7 @@ Compares the variable on the left with the value or variable on the right of the
 if(a < b) { ...
 ```
 
-### <= (less or equal than)
+### <= (less than or equal to)
 
 Compares the variable on the left with the value or variable on the right of the operator. Returns true when the left operand is is less than or equal to the right one.
 
@@ -49,7 +49,7 @@ Compares the variable on the left with the value or variable on the right of the
 if(a > b) { ...
 ```
 
-### >= (greater or equal than)
+### >= (greater than or equal to)
 
 Compares the variable on the left with the value or variable on the right of the operator. Returns true when the left operand is greater than or equal to the right one.
 
