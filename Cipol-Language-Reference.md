@@ -132,9 +132,13 @@ The Cipol programming language can be divided in three main parts: functions, va
 
 [< (less than)](./Comparison-Operators#-less-than)
 
+[<= (less than or equal to)](./Comparison-Operators#-less-than-or-equal-to)
+
 [\== (equal to)](./Comparison-Operators#-equal-to)
 
 [\> (greater)](./Comparison-Operators#-greater)
+
+[\>= (greater than or equal to)](./Comparison-Operators#-greater-than-or-equal-to)
 
 ### Boolean Operators
 
