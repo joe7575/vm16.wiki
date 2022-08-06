@@ -18,6 +18,16 @@ Compares the variable on the left with the value or variable on the right of the
 if(a < b) { ...
 ```
 
+### <= (less or equal than)
+
+Compares the variable on the left with the value or variable on the right of the operator. Returns true when the left operand is is less than or equal to the right one.
+
+**Example:**
+
+```c
+if(a <= b) { ...
+```
+
 ### == (equal to)
 
 Compares the variable on the left with the value or variable on the right of the operator. Returns true when the two operands are equal.
@@ -36,7 +46,18 @@ Compares the variable on the left with the value or variable on the right of the
 **Example:**
 
 ```c
-if(a  > b) { ...
+if(a > b) { ...
+```
+
+### >= (greater or equal than)
+
+Compares the variable on the left with the value or variable on the right of the operator. Returns true when the left operand is greater than or equal to the right one.
+
+
+**Example:**
+
+```c
+if(a >= b) { ...
 ```
 
 Comparison Operators can only be used in `if`, `for`, and `while` condition.
