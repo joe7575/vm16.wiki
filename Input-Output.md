@@ -11,7 +11,7 @@ putchar(char)
 **Examples:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 func foo() {
   var char = 'AB';
@@ -37,7 +37,7 @@ putstr(str)
 **Examples:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 var str1 = "Hello1";
 
