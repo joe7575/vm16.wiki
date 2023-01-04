@@ -13,8 +13,8 @@ memcpy(dest, src, n)
 **Example:**
 
 ```c
-import "stdio.asm"
-import "mem.asm"
+import "sys/stdio.asm"
+import "sys/mem.asm"
 
 var src = "Hello world!";
 var dest[8];
