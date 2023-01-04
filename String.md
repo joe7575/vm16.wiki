@@ -26,8 +26,8 @@ The function returns `dst`.
 **Example:**
 
 ```c
-import "stdio.asm"
-import "string.asm"
+import "sys/stdio.asm"
+import "sys/string.asm"
 
 var s = "Hello world!";
 var arr[7];
@@ -50,8 +50,8 @@ strlen(str)
 **Example:**
 
 ```c
-import "stdio.asm"
-import "string.asm"
+import "sys/stdio.asm"
+import "sys/string.asm"
 
 var s = "Hello world!";
 
@@ -102,7 +102,7 @@ Appends a copy of the source string to the destination string. The terminating n
 **Example:**
 
 ```c
-import "string.asm"
+import "sys/string.asm"
 
 var s[32] = {0};
 
