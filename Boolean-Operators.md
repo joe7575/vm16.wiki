@@ -23,7 +23,7 @@ Boolean Operators can only be used in `if`, `for`, and `while` condition.
 **Example:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 func init() {
   var a = 1;
