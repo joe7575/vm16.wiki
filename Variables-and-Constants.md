@@ -33,7 +33,7 @@ All three figures have the same value 511.
 **Examples:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 var MaxVal = 32;
 
@@ -55,7 +55,7 @@ To avoid magic numbers in your program define constants with meaningful names in
 Constants can only be defined outside of a function.
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 const MAX_VAL = 32;
 
@@ -97,7 +97,7 @@ An advantage of pointers is that they can be created (declared) as local variabl
 **Examples:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 var str1[] = "Hello1";                                // automatically zero terminated
 var str2[4] = {'He', 'll', 'o2', '\0'};               // explicit zero terminated
@@ -127,7 +127,7 @@ Since variables are always 16 bits in size, one or two characters can be stored 
 **Examples:**
 
 ```c
-import "stdio.asm"
+import "sys/stdio.asm"
 
 var ch1 = 'He';
 
