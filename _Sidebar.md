@@ -1,6 +1,6 @@
 ### [Home](https://github.com/joe7575/vm16/wiki)
 
-### [Cipol-Language-Reference](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference)
+### [mC-Language-Reference](https://github.com/joe7575/vm16/wiki/mC-Language-Reference)
 
 - [Arithmetic Operators](./Arithmetic-Operators)
 - [Bitwise Operators](./Bitwise-Operators)
