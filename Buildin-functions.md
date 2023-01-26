@@ -65,3 +65,21 @@ The function returns the read input `value`.
 ```c
 val = input(3);  // Read an input value from port #3.
 ```
+
+### sizeof
+
+The sizeof operator returns the number of words occupied by an array.
+
+```c
+sizeof(arr)
+```
+
+`arr` is the array to get the size of. The operator returns the number of words (1..n).
+
+**Example:**
+
+```c
+var buff[8];
+
+addr = recv_msg(buff, sizeof(buff));
+```
