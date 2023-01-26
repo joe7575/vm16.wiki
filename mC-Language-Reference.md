@@ -18,6 +18,8 @@ The mC programming language can be divided in three main parts: functions, varia
 
 [input](./Buildin-functions#input)
 
+[sizeof](./Buildin-functions#sizeof)
+
 ### Memory library (mem.asm)
 
 [memcpy](./Memory#memcpy)
