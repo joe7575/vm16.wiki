@@ -37,6 +37,50 @@ Forgetting to end a line in a semicolon will result in a compiler error. The err
 
 ### {} (curly braces)
 
+Curly braces (also referred to as just "braces" or as "curly brackets") are a major part of the mC programming language. They are used in several different constructs, outlined below, and this can sometimes be confusing for beginners.
+An opening curly brace { must always be followed by a closing curly brace }. This is a condition that is often referred to as the braces being balanced. 
+
+Unbalanced braces can often lead to cryptic, impenetrable compiler errors that can sometimes be hard to track down in a large program. Because of their varied usages, braces are also incredibly important to the syntax of a program and moving a brace one or two lines will often dramatically affect the meaning of a program.
+
+#### Example
+
+The main uses of curly braces are listed in the examples below.
+
+**Functions**
+
+```c
+func myfunction(argument) {
+  // any statement(s)
+}
+```
+
+**Loops**
+
+```c
+while (boolean expression) {
+  // any statement(s)
+}
+
+for (initialisation; termination condition; incrementing expr) {
+  // any statement(s)
+}
+```
+
+**Conditional Statements**
+
+```c
+if (boolean expression) {
+  // any statement(s)
+}
+
+else if (boolean expression) {
+  // any statement(s)
+}
+else {
+  // any statement(s)
+}
+```
+
 ### \_asm\_ (inline assembler)
 
 The compiler allows inline assembler.
