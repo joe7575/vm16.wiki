@@ -23,6 +23,7 @@ func time_slot(cycle) {
 }
 ```
 
-- For the function `foo(a)` parameter `a` is on stack position `[SP+1]`
-- For the function `foo(a, b)` parameter `a` is on stack position `[SP+2]` and parameter `b` is on stack position `[SP+1]`
-- For the function `foo(a, b, c)` parameter `a` is on stack position `[SP+3]`, parameter `b` is on stack position `[SP+2]`, and parameter `b` is on stack position `[SP+1]`
+- The return value must be provided in register `A` (the instruction `ret` is provided by the C function framework)
+- For function `foo(a)`, parameter `a` is on stack position `[SP+1]`
+- For the function `foo(a, b)`, the parameter `a` is on the stack position `[SP+2]` and the parameter `b` is on the stack position `[SP+1]`
+- For the function `foo(a,b,c)`, the parameter `a` is on the stack position `[SP+3]`, the parameter `b` is on the stack position `[SP+2]` and the parameter `b ` is on stack position `[SP+1]`
