@@ -121,6 +121,58 @@ exit:
 // more statements ...
 ```
 
+#### Labels as Values
+
+mC supports values as goto labels according to [Labels as Values](https://gcc.gnu.org/onlinedocs/gcc/Labels-as-Values.html).
+This allows to implement a switch/case similar behaviour.
+
+```c
+import "sys/stdio.asm"
+import "sys/math.asm"
+
+func init() {
+  setstdout(1);  // use terminal windows for stdout
+  putchar('\b'); // clear entire screen
+}
+
+// Goto jump table
+static var arr[] = {&&mark1, &&mark2, &&mark3, &&default};
+
+func foo(idx) {
+  idx = min(idx, 3);
+
+  while(1) {
+    goto *arr[idx];
+
+    mark1:
+      putstr("Mark 1\n");
+      break;
+
+    mark2:
+      putstr("Mark 2\n");
+      break;
+
+    mark3:
+      putstr("Mark 3\n");
+      break;
+
+    default:
+      putstr("Default\n");
+      break;
+
+  }
+}
+
+func loop() {
+  foo(0);
+  foo(1);
+  foo(2);
+  foo(3);
+  foo(4);
+  sleep(5);
+}
+```
+
 -------------------------
 
 ### if
