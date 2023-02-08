@@ -11,7 +11,7 @@ import "myfile.c"
 The file extension ('c' or 'asm') must also be specified, as well as the pathname (like 'sys/' or 'lib/').
 A program can be structured in several files. In this case the "main" file has to import the other files.
 
-### // (comment)
+### Comments
 
 A comment starts with a slash asterisk `/*` and ends with a asterisk slash `*/` and can be anywhere in your program.
 Comments can span several lines within your program.
