@@ -106,9 +106,9 @@ The mC programming language can be divided in three main parts: functions, varia
 
 [import](./Further-Syntax#import)
 
-[// (comment)](./Further-Syntax#comment)
+[// (comment)](./Further-Syntax#comments)
 
-[/* .. */ (comment)](./Further-Syntax#comment)
+[/* .. */ (comment)](./Further-Syntax#comments)
 
 [; (semicolon)](./Further-Syntax#semicolon)
 
