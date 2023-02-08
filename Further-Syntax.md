@@ -13,11 +13,22 @@ A program can be structured in several files. In this case the "main" file has t
 
 ### // (comment)
 
-The compiler support single line comments. All charactes after the "//" or comments and ignored by the compiler
+A comment starts with a slash asterisk `/*` and ends with a asterisk slash `*/` and can be anywhere in your program.
+Comments can span several lines within your program.
+
+The compiler supports also single line comments. All characters after the `//` slashes are ignored by the compiler.
 
 ```c
+/*
+ * this is a comment
+ */
+
 // this is a comment
-func foo() { // this is also a comment
+func init() {
+}
+
+/* this is a comment */
+func loop() { // this is also a comment
 }
 ```
 
