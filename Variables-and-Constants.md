@@ -167,6 +167,8 @@ You can declare an array without initializing it as in `myVals`.
 In `myNums` we declare an array without explicitly choosing a size. The compiler counts the elements and creates an array of the appropriate size.
 Finally you can both initialize and size your array, as in `arr1`.
 
+The maximum size of an array is 2048 elements.
+
 **Accessing an Array**
 
 Arrays are zero indexed, that is, referring to the array initialization above, the first element of the array is at index 0, hence
